@@ -1,0 +1,16 @@
+{
+  "id": "author.my-plugin",
+  "name": "My plugin",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Shows the score with a message of your choice.",
+  "author": "Author Name",
+  "license": "MIT",
+  "logic": { "node": "dist/main.js" },
+  "web": "dist/web",
+  "pages": {
+    "settings": { "kind": "panel", "title": "Settings", "file": "settings.html" },
+    "score": { "kind": "scene", "title": "Score", "file": "score.html" }
+  },
+  "provides": ["contracts/message.json"]
+}
