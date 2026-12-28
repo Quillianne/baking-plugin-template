@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Score</title>
+    <style>
+      body { margin: 0; font: 700 32px system-ui, sans-serif; color: white; }
+      #score { display: inline-flex; gap: 16px; padding: 12px 24px; background: #111c; }
+      #score[hidden] { display: none; }
+      #message { font-weight: 400; }
+    </style>
+  </head>
+  <body>
+    <div id="score" hidden>
+      <span id="blue"></span><span id="message"></span><span id="orange"></span>
+    </div>
+    <script type="module" src="score.js"></script>
+  </body>
+</html>
