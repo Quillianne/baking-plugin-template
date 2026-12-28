@@ -1,0 +1,14 @@
+{
+  "name": "author.my-plugin",
+  "version": "1.0",
+  "description": "The message shown with the score.",
+  "data": {
+    "message": { "type": "string" }
+  },
+  "functions": {
+    "setMessage": {
+      "description": "Changes the message and keeps it.",
+      "input": { "type": "string", "maxLength": 100 }
+    }
+  }
+}
