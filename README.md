@@ -42,7 +42,6 @@ When you save a file, the plugin starts again and its pages reload.
 | `src/main.ts` | The process, with access to the whole computer |
 | `src/pages` | The pages: `settings` in the app, `score` in OBS or above the game |
 | `contracts` | What the process offers to the pages and to other plugins |
-| `vendor` | The SDK, until it is on npm |
 
 Remove what you do not need, from `baking.json` too: every part is optional.
 [Write a plugin](https://github.com/Quillianne/BakingCore/blob/main/docs/plugins.md)

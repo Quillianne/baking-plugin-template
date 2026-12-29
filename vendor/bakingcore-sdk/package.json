@@ -1,9 +1,0 @@
-{
-  "name": "@bakingcore/sdk",
-  "version": "0.1.0",
-  "description": "Write plugins for BakingCore",
-  "license": "MIT",
-  "type": "module",
-  "exports": "./src/index.ts",
-  "sideEffects": false
-}
